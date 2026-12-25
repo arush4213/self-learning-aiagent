@@ -1,0 +1,5 @@
+flask
+google-genai
+ddgs
+python-dotenv
+upstash-redis
